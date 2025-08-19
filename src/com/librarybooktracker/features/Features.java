@@ -95,7 +95,7 @@ public class Features {
 	}
 	
 	private static void searchBook(Scanner sc) {
-		System.out.println("enter keyword (title/author");
+		System.out.println("enter keyword (title/author)");
 		String keyword =sc.nextLine().toLowerCase();
 		boolean found =false;
 		for(Book b : books) {
